@@ -17,8 +17,6 @@ Tokenomics:
               Type: Concept
               Status: draft
               Description: "The atomic unit of AI: the chunk of text a model reads and writes, and the basis for most AI billing."
-              Links:
-                "https://www.tokeneconomics.com/what-is-ai-tokenomics/"
             Algorithm:
               Status: draft
               Description: "The method used to split text into tokens."
@@ -1544,8 +1542,6 @@ Tokenomics:
                   Type: KPI
                   Status: draft
                   Description: "The speed at which tokens arrive, measured as tokens per second per user. One of the two axes of token value, alongside intelligence."
-                  Links:
-                    "https://www.tokeneconomics.com/what-is-ai-tokenomics/"
             Reliability:
               Status: draft
               Description: "Keeping a serving deployment available and healthy under real traffic, the service sense of reliability rather than the consistency of results across repeated runs."
@@ -1840,8 +1836,6 @@ Tokenomics:
                   Type: Concept
                   Status: draft
                   Description: "The habit of running everything through the most powerful model because tokens felt free."
-                  Links:
-                    "https://www.tokeneconomics.com/what-is-ai-tokenomics/"
             Routing:
               Status: RC
               Description: "Directing each request to the model or serving path that meets the task's quality bar at the lowest cost, the decision layer over a mixed portfolio of hosted and open-weight models. A router answers the cost question against a quality bar set elsewhere; it does not define the bar."
@@ -1915,8 +1909,6 @@ Tokenomics:
             Caching:
               Status: RC
               Description: "Reusing prior results to avoid paying for repeated work, measured against a provider-specific break-even rather than a generic hit-rate feeling."
-              Links:
-                - "https://www.tokeneconomics.com/cache-explainer-consumption-wg-internal-draft/"
               children:
                 Cache measurement:
                   Status: RC
@@ -2823,8 +2815,6 @@ Tokenomics:
               Type: Concept
               Status: draft
               Description: "Efficiency that lowers unit cost can raise total consumption and total spend. It shows clearly in AI, where falling token prices accompany rising total spend."
-              Links:
-                "https://www.tokeneconomics.com/what-is-ai-tokenomics/"
         Purchase Options:
           Status: draft
           Training: fundamentals
@@ -3230,7 +3220,7 @@ Tokenomics:
                       Description: "For a claim and a cost to compose into a return, TCA has to land on the same workload boundary as the outcome. The value side defines the grain; the requirement is stated here and the solution is being built separately."
                 Quality Floor:
                   Status: draft
-                  Description: "The pass bar for acceptable output on a specific workload: quality is the gate, not a multiplier. Value only counts when output clears the floor, cheap output that misses it is waste, and full utilization of a model that misses it is waste rather than efficiency."
+                  Description: "The pass bar for acceptable AI output on a specific workload: a binary pass signal on every AI output before a task is submitted or takes effect, not a multiplier and not the check on the task or outcome itself. Value only counts when output clears the floor, cheap output that misses it is waste, and full utilization of a model that misses it is waste rather than efficiency."
                   children:
                     Task-specific criteria:
                       Type: Concept
@@ -3243,11 +3233,11 @@ Tokenomics:
                     Re-baselining:
                       Type: Concept
                       Status: draft
-                      Description: "A floor calibrated for one model generation goes stale for the next, so it must be re-established as models evolve."
+                      Description: "A floor calibrated for one model generation can go stale for the next, so it may be deliberately re-established across generations. Swapping models does not move it on its own, and it is never lowered just to let a cheaper model pass."
                     Floor versus work quality:
                       Type: Concept
                       Status: draft
-                      Description: "The floor is a binary pass signal for the AI output; the Product Quality category means the quality of the work the business ships. The rename from Output Quality exists to keep the two from talking past each other."
+                      Description: "The floor judges each AI output before the task is submitted, and a miss means a retry. The checks on the work judge the submitted task, where a miss means scrap, and the shipped outcome, where a miss means a recall. The two are told apart by what is being judged, not by the kind of check: lint on each proposed diff is a floor check, while lint, tests, and review on the finished pull request judge the task. Product Quality is the quality of the work the business ships."
             Outcome KPIs:
               Status: draft
               Description: "The outcome-facing readouts of unit economics, where cost per unit stops describing production efficiency and starts describing business results."
