@@ -3033,6 +3033,10 @@ Tokenomics:
                   Type: Concept
                   Status: draft
                   Description: "The vendor-neutral standard for traces and metrics, including conventions for generative AI calls."
+                VEST:
+                  Type: Concept
+                  Status: draft
+                  Description: "Value Evidence for Spend and Telemetry: a Tokenomics Foundation proposal for a FOCUS-aligned data model that joins five datasets (cost and usage, telemetry, task, outcome, value) so AI spend can be traced through the work it served to verified results and their worth. Its focus.* attributes put the join keys on OpenTelemetry spans, and its outcome and value data feed Business Outcomes."
     Value:
       Status: RC
       Training: fundamentals
